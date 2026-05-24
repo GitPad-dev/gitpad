@@ -1,11 +1,14 @@
 import React from "react";
-import { Radar, Github, Compass, Telescope, Bookmark } from "lucide-react";
+import { Radar, Github, Compass, Telescope, Bookmark, Activity, TrendingUp, Search } from "lucide-react";
 
 const NAV = [
   { id: "mission", label: "Mission", icon: Compass },
   { id: "map", label: "Cosmic Map", icon: Radar },
+  { id: "pulse", label: "Pulse", icon: Activity },
   { id: "repos", label: "Repos", icon: Github },
   { id: "agents", label: "Agents", icon: Telescope },
+  { id: "trending", label: "Trending", icon: TrendingUp },
+  { id: "did-explorer", label: "DID", icon: Search },
   { id: "peers", label: "Peers" },
   { id: "nodes", label: "Nodes" },
   { id: "bookmarks", label: "Saved", icon: Bookmark },
