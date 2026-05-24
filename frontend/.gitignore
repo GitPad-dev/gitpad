@@ -21,3 +21,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Personal X / social media assets — NOT for repo
+public/x-profile.svg
+public/x-banner.svg

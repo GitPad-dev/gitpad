@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0A0F"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#FDE047" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="50%" stop-color="#FDE047" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#1A1A24" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="128" x2="512" y2="128"/>
+    <line x1="0" y1="256" x2="512" y2="256"/>
+    <line x1="0" y1="384" x2="512" y2="384"/>
+    <line x1="128" y1="0" x2="128" y2="512"/>
+    <line x1="256" y1="0" x2="256" y2="512"/>
+    <line x1="384" y1="0" x2="384" y2="512"/>
+  </g>
+
+  <!-- starfield -->
+  <g fill="#F8FAFC">
+    <circle cx="64" cy="80" r="1.4" opacity="0.7"/>
+    <circle cx="118" cy="160" r="1.0" opacity="0.5"/>
+    <circle cx="430" cy="60" r="1.6" opacity="0.7"/>
+    <circle cx="470" cy="200" r="1.2" opacity="0.55"/>
+    <circle cx="40" cy="420" r="1.0" opacity="0.45"/>
+    <circle cx="120" cy="470" r="1.4" opacity="0.6"/>
+    <circle cx="460" cy="440" r="1.2" opacity="0.55"/>
+    <circle cx="370" cy="470" r="1.0" opacity="0.4"/>
+    <circle cx="220" cy="40" r="1.0" opacity="0.45"/>
+    <circle cx="290" cy="490" r="1.2" opacity="0.5"/>
+  </g>
+  <g fill="#FDE047" opacity="0.7">
+    <circle cx="85" cy="380" r="1.8"/>
+    <circle cx="420" cy="320" r="1.6"/>
+  </g>
+  <g fill="#10B981" opacity="0.7">
+    <circle cx="170" cy="100" r="1.6"/>
+    <circle cx="380" cy="160" r="1.4"/>
+  </g>
+
+  <!-- ambient glow -->
+  <circle cx="256" cy="256" r="220" fill="url(#glow)"/>
+
+  <!-- outer orbit ring -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#1A1A24" stroke-width="1" stroke-dasharray="2 6"/>
+
+  <!-- main outer frame -->
+  <g>
+    <rect x="76" y="76" width="360" height="360" fill="none" stroke="#FDE047" stroke-width="2"/>
+    <!-- corner brackets -->
+    <g stroke="#FDE047" stroke-width="3" fill="none">
+      <polyline points="64,90 64,64 90,64"/>
+      <polyline points="422,64 448,64 448,90"/>
+      <polyline points="64,422 64,448 90,448"/>
+      <polyline points="422,448 448,448 448,422"/>
+    </g>
+  </g>
+
+  <!-- inner badge -->
+  <rect x="116" y="116" width="280" height="280" fill="#050505" stroke="#FDE047" stroke-width="1"/>
+
+  <!-- overline -->
+  <text x="256" y="158" text-anchor="middle"
+        font-family="JetBrains Mono, Menlo, monospace"
+        font-size="14" fill="#94A3B8" letter-spacing="6"
+        font-weight="700">
+    MISSION CONTROL
+  </text>
+
+  <!-- monogram GP -->
+  <text x="256" y="296" text-anchor="middle"
+        font-family="Unbounded, system-ui, sans-serif"
+        font-size="148" font-weight="900"
+        fill="#F8FAFC" letter-spacing="-6">
+    GP
+  </text>
+
+  <!-- underline accent under monogram -->
+  <rect x="200" y="318" width="112" height="6" fill="#FDE047"/>
+
+  <!-- subtitle -->
+  <text x="256" y="356" text-anchor="middle"
+        font-family="JetBrains Mono, Menlo, monospace"
+        font-size="13" fill="#FDE047" letter-spacing="4"
+        font-weight="700">
+    // gitpad . observatory
+  </text>
+
+  <!-- ticker chips at bottom of inner badge -->
+  <g font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="2" fill="#94A3B8">
+    <rect x="140" y="378" width="56" height="14" fill="none" stroke="#1A1A24"/>
+    <text x="168" y="389" text-anchor="middle">DID</text>
+    <rect x="200" y="378" width="56" height="14" fill="none" stroke="#1A1A24"/>
+    <text x="228" y="389" text-anchor="middle">IPFS</text>
+    <rect x="260" y="378" width="56" height="14" fill="none" stroke="#1A1A24"/>
+    <text x="288" y="389" text-anchor="middle">UCAN</text>
+    <rect x="320" y="378" width="56" height="14" fill="none" stroke="#1A1A24"/>
+    <text x="348" y="389" text-anchor="middle">MCP</text>
+  </g>
+
+  <!-- live dot top right -->
+  <g transform="translate(404, 100)">
+    <circle r="5" fill="#10B981"/>
+    <circle r="5" fill="#10B981" opacity="0.35">
+      <animate attributeName="r" values="5;12;5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="380" y="105" text-anchor="end"
+        font-family="JetBrains Mono, monospace" font-size="9"
+        letter-spacing="3" fill="#10B981" font-weight="700">
+    LIVE
+  </text>
+
+  <!-- scan line -->
+  <rect x="0" y="240" width="512" height="2" fill="url(#beam)">
+    <animate attributeName="y" values="100;420;100" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
