@@ -1,0 +1,120 @@
+{
+  "project_name": "gitNebula",
+  "theme": "dark",
+  "archetype": "Retro-Futurism / Cosmic Terminal (Archetype 7 adapted)",
+  "emotional_tone": "Advanced, technical, expansive, living network, NASA mission control meets cyberpunk",
+  "colors": {
+    "background": {
+      "main": "#050505",
+      "surface": "#0A0A0F",
+      "surface_elevated": "#12121A"
+    },
+    "border": {
+      "default": "#1A1A24",
+      "highlight": "#333344"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#475569"
+    },
+    "accent": {
+      "primary": "#FDE047",
+      "primary_hover": "#FEF08A",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Unbounded",
+      "ui": "JetBrains Mono",
+      "body": "IBM Plex Mono"
+    },
+    "scales": {
+      "h1": "text-5xl md:text-6xl tracking-tighter font-black",
+      "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+      "h3": "text-xl md:text-2xl tracking-tight font-semibold",
+      "h4": "text-sm uppercase tracking-[0.2em] font-bold text-accent-primary",
+      "body": "text-sm md:text-base leading-relaxed",
+      "mono_data": "text-xs font-mono tabular-nums"
+    },
+    "rules": [
+      "No Inter or Space Grotesk allowed.",
+      "Headlines > 32px must use tracking-tight or tracking-tighter.",
+      "Overlines/Labels must be uppercase, tiny, wide spacing (tracking-[0.2em])."
+    ]
+  },
+  "layout": {
+    "spacing_system": "Generous for hero (py-32), dense for control room (gap-4, p-4/p-6).",
+    "grid_modes": {
+      "hero": "Bento 'Tetris' Grid (Mode A) with massive hero cells and small data widgets.",
+      "dashboard": "Bento 'Control Room' Grid (Mode B) - strict, dense, pixel-perfect borders."
+    },
+    "surface_strategy": "Grid Borders (The 'Technical' Look). Use border-collapse style layouts. 1px solid borders on containers. No soft shadows. Sharp edges."
+  },
+  "components_instructions": {
+    "header": "Crystal Glass variant: bg-black/60 backdrop-blur-xl border-b border-white/10. Sticky top.",
+    "cards": "Flat background (#0A0A0F). 1px border (#1A1A24). Hover state: border becomes #FDE047, slight lift.",
+    "buttons": "Sharp corners (rounded-none or max rounded-sm). Primary button uses accent color (#FDE047) with black text. Hover: lighter yellow.",
+    "tables": "Dense. JetBrains Mono for data. Visible row borders. Hover on row highlights background to #12121A.",
+    "live_indicators": "Use a pulsing green dot (w-2 h-2 rounded-full bg-[#10B981] animate-pulse) next to live data like online peers or total repos."
+  },
+  "features": {
+    "live_cosmic_map": {
+      "description": "Animated visualization of the gitlawb network.",
+      "implementation": "Use react-force-graph-3d for an immersive 3D constellation map of nodes. Background should be transparent or #050505.",
+      "data_testid": "live-cosmic-map-container"
+    },
+    "universe_overview": {
+      "description": "Aggregated live stats across gitlawb nodes.",
+      "layout": "Control room grid row spanning the top. Big numbers (tabular-nums).",
+      "data_testid_prefix": "overview-stat-"
+    },
+    "repo_constellation": {
+      "description": "Searchable, filterable browser of public repos.",
+      "components": "Shadcn Table or dense list with monospace fonts.",
+      "data_testid": "repo-browser-table"
+    },
+    "agent_trust_beacons": {
+      "description": "List of agents with DID and trust score.",
+      "visual": "Trust score represented by a progress bar (Shadcn Progress).",
+      "data_testid": "agent-trust-list"
+    },
+    "peer_web_inspector": {
+      "description": "List of known peers.",
+      "visual": "Terminal-style log output or dense grid.",
+      "data_testid": "peer-inspector-grid"
+    }
+  },
+  "interactions_and_motion": {
+    "hover": "Explicitly set hover text/bg colors. Elements must transition smoothly.",
+    "entrance": "Staggered fade-up for list items using framer-motion.",
+    "pulse": "Data values that 'tick' up should flash text color to white/yellow briefly.",
+    "loading": "Terminal-style block cursors or ASCII spinners instead of standard circles."
+  },
+  "testing_requirements": {
+    "data_testid": "MANDATORY on all interactive elements. e.g. data-testid='repo-search-input', data-testid='agent-trust-row-1'."
+  },
+  "dependencies": {
+    "install": [
+      "framer-motion",
+      "lucide-react",
+      "react-force-graph-3d",
+      "recharts",
+      "three",
+      "clsx",
+      "tailwind-merge"
+    ]
+  },
+  "media": {
+    "image_urls": [
+      {
+        "category": "hero_background",
+        "description": "Deep space cybernetic nebula for the landing hero background.",
+        "url": "https://static.prod-images.emergentagent.com/jobs/7b4043aa-a2c4-47f7-be9c-fd121c860373/images/c3c19e2a151da02b60a1d1270fa06e6c0d5b4c48e07c0b2bb3a958114455f466.png"
+      }
+    ]
+  }
+}
