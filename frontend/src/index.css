@@ -22,12 +22,30 @@ body,
     min-height: 100%;
 }
 
+html {
+    /* Crisp rendering on all densities */
+    text-rendering: optimizeLegibility;
+}
+
 body {
     margin: 0;
     font-family: "IBM Plex Mono", ui-monospace, "Menlo", monospace;
+    font-feature-settings: "ss01", "ss02", "calt", "liga";
+    font-variant-ligatures: contextual;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background-color: #050505;
+    line-height: 1.55;
+}
+
+/* Display headlines: Unbounded with optical refinements */
+.font-display,
+.headline,
+h1.headline,
+h2.headline,
+h3.headline {
+    font-family: "Unbounded", system-ui, sans-serif;
+    font-feature-settings: "ss01", "ss02", "calt";
 }
 
 ::selection {
@@ -221,6 +239,23 @@ body {
     letter-spacing: -0.04em;
     line-height: 0.95;
     font-weight: 900;
+    /* Optical sharpening for big heads */
+    -webkit-font-smoothing: antialiased;
+    text-wrap: balance;
+}
+
+/* Body prose helper for paragraphs that should breathe */
+.prose-body {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: 0.005em;
+}
+
+/* Mono UI labels */
+.mono-ui {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-feature-settings: "ss02", "zero", "calt";
 }
 
 /* Scanline */

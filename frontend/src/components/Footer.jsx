@@ -1,5 +1,5 @@
 import React from "react";
-import { Github, Radio, Zap } from "lucide-react";
+import { Github, Radio, Zap, Twitter } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -26,6 +26,15 @@ export default function Footer() {
             An independent observatory for the gitlawb decentralized git
             network. Not affiliated.
           </p>
+          <a
+            href="https://x.com/GitpadHQ"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 mt-4 gp-chip text-haze-200 hover:text-beam hover:border-beam"
+            data-testid="footer-x-link"
+          >
+            <Twitter size={11} /> @GitpadHQ
+          </a>
         </div>
         <div>
           <div className="overline mb-3">// upstream</div>

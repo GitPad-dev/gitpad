@@ -99,6 +99,19 @@ export default function Hero({ overview, onLaunch, onScroll }) {
             </a>
           </motion.div>
 
+          <motion.div
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.32 }}
+            className="mt-3 inline-flex items-start gap-2 self-start gp-chip border-signal-warn/40 text-signal-warn"
+            data-testid="hero-token-notice"
+          >
+            <Sparkles size={11} className="mt-[1px]" />
+            <span className="font-mono text-[10px] uppercase tracking-[0.18em]">
+              notice · no $GITPAD token live yet · ignore impersonators · not affiliated with $GITLAWB
+            </span>
+          </motion.div>
+
           {/* Tetris stats strip */}
           <motion.div
             initial={{ opacity: 0, y: 16 }}
