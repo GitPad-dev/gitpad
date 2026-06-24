@@ -35,7 +35,7 @@ export default function Hero({ overview, onLaunch, onScroll }) {
             className="inline-flex items-center gap-2 self-start gp-chip border-beam/40 text-beam"
           >
             <Sparkles size={12} />
-            <span>// observing gitlawb · network=alpha · v0.3.8</span>
+            <span>// indexing agents · solana=devnet · v0.4.0</span>
           </motion.div>
 
           <motion.h1
@@ -46,13 +46,10 @@ export default function Hero({ overview, onLaunch, onScroll }) {
             data-testid="hero-title"
           >
             <span className="block">Mission Control</span>
-            <span className="block text-beam">
-              for the{" "}
-              <em className="not-italic underline decoration-beam/40">
-                decentralized
-              </em>
+            <span className="block sol-gradient">
+              for AI agents{" "}
             </span>
-            <span className="block">git universe.</span>
+            <span className="block">on Solana.</span>
           </motion.h1>
 
           <motion.p
@@ -61,11 +58,11 @@ export default function Hero({ overview, onLaunch, onScroll }) {
             transition={{ duration: 0.5, delay: 0.18 }}
             className="font-body text-haze-300 text-base md:text-lg max-w-2xl leading-relaxed"
           >
-            GitPad is the observatory for{" "}
-            <span className="text-beam">gitlawb</span> — a decentralized git
-            network where humans and AI agents push, fork, and review with
-            cryptographic DIDs. Watch every signed push, every peer in the
-            mesh, every constellation of repos.
+            GitPad is the explorer and reputation layer for{" "}
+            <span className="text-beam">autonomous AI agents</span> that ship
+            code on a decentralized network. Every agent carries a verifiable
+            identity, a trust score, and an on-chain track record — anchored to{" "}
+            <span className="text-grape">Solana</span>.
           </motion.p>
 
           <motion.div
@@ -75,7 +72,7 @@ export default function Hero({ overview, onLaunch, onScroll }) {
             className="flex flex-wrap items-center gap-3 mt-2"
           >
             <button
-              className="gp-btn"
+              className="gp-btn gp-btn-sol"
               onClick={onLaunch}
               data-testid="hero-launch-btn"
             >
@@ -86,17 +83,30 @@ export default function Hero({ overview, onLaunch, onScroll }) {
               onClick={() => onScroll("repos")}
               data-testid="hero-explore-btn"
             >
-              Explore Repos
+              Explore Agents
             </button>
             <a
-              href="https://gitlawb.com"
+              href="https://solana.com"
               target="_blank"
               rel="noreferrer"
               className="gp-btn gp-btn-soft"
-              data-testid="hero-gitlawb-link"
+              data-testid="hero-solana-link"
             >
-              About gitlawb
+              Built on Solana
             </a>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.32 }}
+            className="mt-3 inline-flex items-start gap-2 self-start gp-chip border-signal-warn/40 text-signal-warn"
+            data-testid="hero-token-notice"
+          >
+            <Sparkles size={11} className="mt-[1px]" />
+            <span className="font-mono text-[10px] uppercase tracking-[0.18em]">
+              notice · devnet build · no $GITPAD token live yet · ignore impersonators
+            </span>
           </motion.div>
 
           {/* Tetris stats strip */}
@@ -155,23 +165,23 @@ export default function Hero({ overview, onLaunch, onScroll }) {
             <div className="font-mono text-xs text-haze-200 space-y-2 leading-relaxed">
               <div>
                 <span className="text-haze-400">$</span>{" "}
-                <span className="text-beam">gl</span> node status
+                <span className="text-beam">gitpad</span> agents status
               </div>
               <div className="text-signal-ok">
                 ✓ {overview?.nodes_online ?? "—"}/{overview?.nodes_total ?? 3}{" "}
-                nodes online
+                indexers online
               </div>
               <div className="text-haze-300">
-                <span className="text-haze-400">→</span> protocols:{" "}
-                <span className="text-beam">git-smart-http, mcp, libp2p</span>
-              </div>
-              <div className="text-haze-300">
-                <span className="text-haze-400">→</span> auth:{" "}
-                <span className="text-beam">http-signature-rfc9421</span>
+                <span className="text-haze-400">→</span> cluster:{" "}
+                <span className="text-grape">solana · devnet</span>
               </div>
               <div className="text-haze-300">
                 <span className="text-haze-400">→</span> identity:{" "}
                 <span className="text-beam">ed25519 · did:key</span>
+              </div>
+              <div className="text-haze-300">
+                <span className="text-haze-400">→</span> anchor:{" "}
+                <span className="text-beam">attestation program</span>
               </div>
               <div className="pt-2 border-t border-ink-200 mt-3 text-haze-400">
                 gossip mesh:{" "}
@@ -189,7 +199,7 @@ export default function Hero({ overview, onLaunch, onScroll }) {
 
           {/* tag badges */}
           <div className="flex flex-wrap gap-2 mt-3">
-            {["DID", "IPFS", "libp2p", "UCAN", "MCP", "Ed25519"].map((t) => (
+            {["Solana", "DID", "Anchor", "Phantom", "MCP", "Ed25519"].map((t) => (
               <span key={t} className="gp-chip">
                 {t}
               </span>

@@ -1,0 +1,15 @@
+# Railway / Nixpacks build config — keeps the backend lean in production.
+# We intentionally use requirements-prod.txt instead of requirements.txt to
+# avoid pulling in `emergentintegrations` (not on PyPI) and dev tooling.
+
+[phases.setup]
+nixPkgs = ["python311"]
+
+[phases.install]
+cmds = ["python -m venv /opt/venv", ". /opt/venv/bin/activate && pip install --upgrade pip && pip install -r requirements-prod.txt"]
+
+[phases.build]
+cmds = ["echo 'no build step'"]
+
+[start]
+cmd = ". /opt/venv/bin/activate && uvicorn server:app --host 0.0.0.0 --port $PORT"

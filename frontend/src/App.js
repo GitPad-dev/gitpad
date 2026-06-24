@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import "@/App.css";
 import { Toaster } from "sonner";
 
@@ -12,6 +12,9 @@ import PeerInspector from "./components/PeerInspector";
 import NodePanel from "./components/NodePanel";
 import Bookmarks from "./components/Bookmarks";
 import Footer from "./components/Footer";
+import PulseFeed from "./components/PulseFeed";
+import TrendingPanel from "./components/TrendingPanel";
+import DidExplorer from "./components/DidExplorer";
 import { api } from "./lib/api";
 
 function jumpTo(id) {
@@ -28,6 +31,11 @@ function App() {
   const [overview, setOverview] = useState(null);
   const [loading, setLoading] = useState(true);
   const [bookmarks, setBookmarks] = useState([]);
+  const didExplorerRef = useRef(null);
+
+  const inspectDid = useCallback((did) => {
+    if (didExplorerRef.current) didExplorerRef.current.inspect(did);
+  }, []);
 
   const loadOverview = useCallback(() => {
     api
@@ -88,6 +96,8 @@ function App() {
 
       <CosmicMap overview={overview} />
 
+      <PulseFeed onInspectDid={inspectDid} />
+
       <RepoBrowser
         bookmarkRefs={bookmarks}
         onBookmarkChange={loadBookmarks}
@@ -97,6 +107,10 @@ function App() {
         bookmarkRefs={bookmarks}
         onBookmarkChange={loadBookmarks}
       />
+
+      <TrendingPanel onInspectDid={inspectDid} />
+
+      <DidExplorer ref={didExplorerRef} />
 
       <PeerInspector />
 

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0A0F"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="sol" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9945FF"/>
+      <stop offset="100%" stop-color="#14F195"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#14F195" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#9945FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#9945FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="50%" stop-color="#14F195" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#1A1A24" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="100" x2="400" y2="100"/>
+    <line x1="0" y1="200" x2="400" y2="200"/>
+    <line x1="0" y1="300" x2="400" y2="300"/>
+    <line x1="100" y1="0" x2="100" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="400"/>
+    <line x1="300" y1="0" x2="300" y2="400"/>
+  </g>
+
+  <!-- starfield -->
+  <g fill="#F8FAFC">
+    <circle cx="56" cy="64" r="1.4" opacity="0.7"/>
+    <circle cx="340" cy="52" r="1.4" opacity="0.7"/>
+    <circle cx="360" cy="300" r="1.2" opacity="0.55"/>
+    <circle cx="48" cy="330" r="1.2" opacity="0.5"/>
+  </g>
+  <circle cx="70" cy="290" r="2" fill="#9945FF" opacity="0.8"/>
+  <circle cx="330" cy="120" r="2" fill="#14F195" opacity="0.8"/>
+
+  <circle cx="200" cy="190" r="170" fill="url(#glow)"/>
+
+  <!-- orbit ring -->
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#1A1A24" stroke-width="1" stroke-dasharray="2 6"/>
+
+  <!-- outer frame -->
+  <rect x="62" y="62" width="276" height="276" fill="none" stroke="url(#sol)" stroke-width="3"/>
+  <!-- corner brackets -->
+  <g stroke="#14F195" stroke-width="4" fill="none">
+    <polyline points="50,74 50,50 74,50"/>
+    <polyline points="326,50 350,50 350,74"/>
+    <polyline points="50,326 50,350 74,350"/>
+    <polyline points="326,350 350,350 350,326"/>
+  </g>
+
+  <!-- inner badge -->
+  <rect x="92" y="92" width="216" height="216" fill="#050505" stroke="#14F195" stroke-width="1" opacity="0.95"/>
+
+  <!-- overline -->
+  <text x="200" y="132" text-anchor="middle"
+        font-family="JetBrains Mono, Menlo, monospace"
+        font-size="12" fill="#94A3B8" letter-spacing="5" font-weight="700">
+    AI AGENTS · SOLANA
+  </text>
+
+  <!-- monogram GP with gradient P -->
+  <text x="200" y="248" text-anchor="middle"
+        font-family="Unbounded, system-ui, sans-serif"
+        font-size="128" font-weight="900" letter-spacing="-5" fill="#F8FAFC">
+    G<tspan fill="url(#sol)">P</tspan>
+  </text>
+
+  <!-- accent underline -->
+  <rect x="150" y="266" width="100" height="6" fill="url(#sol)"/>
+
+  <!-- subtitle -->
+  <text x="200" y="298" text-anchor="middle"
+        font-family="JetBrains Mono, Menlo, monospace"
+        font-size="11" fill="#14F195" letter-spacing="3" font-weight="700">
+    // gitpad . devnet
+  </text>
+
+  <!-- live dot -->
+  <g transform="translate(312,116)">
+    <circle r="5" fill="#14F195"/>
+    <circle r="5" fill="#14F195" opacity="0.35">
+      <animate attributeName="r" values="5;12;5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- scan line -->
+  <rect x="0" y="190" width="400" height="2" fill="url(#beam)"/>
+</svg>

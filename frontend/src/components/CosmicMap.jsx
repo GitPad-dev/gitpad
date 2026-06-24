@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { formatNumber, timeAgo } from "../lib/format";
 
 /**
- * CosmicMap — animated SVG visualization of the gitlawb network.
+ * CosmicMap — animated SVG visualization of the agent network.
  * Center: aggregated cluster (sun). Each node = orbiting planet.
  * Distance ~ proportional to repo count, color ~ online status.
  * Includes faint background of "repo stars".
@@ -45,7 +45,7 @@ export default function CosmicMap({ overview }) {
             </h2>
           </div>
           <div className="flex items-center gap-4 text-xs font-mono text-haze-300">
-            <LegendDot color="#10B981" label="online" />
+            <LegendDot color="#14F195" label="online" />
             <LegendDot color="#F59E0B" label="warn" />
             <LegendDot color="#475569" label="offline" />
           </div>
@@ -74,7 +74,7 @@ export default function CosmicMap({ overview }) {
             ))}
 
             {/* grid */}
-            <g opacity="0.08" stroke="#FDE047" strokeWidth="0.5">
+            <g opacity="0.08" stroke="#9945FF" strokeWidth="0.5">
               {Array.from({ length: 9 }).map((_, i) => (
                 <line key={`v${i}`} x1={i * 100} y1={0} x2={i * 100} y2={520} />
               ))}
@@ -99,9 +99,9 @@ export default function CosmicMap({ overview }) {
 
             {/* center sun = cluster */}
             <g>
-              <circle cx={450} cy={260} r={36} fill="#050505" stroke="#FDE047" strokeWidth="1" />
-              <circle cx={450} cy={260} r={20} fill="#FDE04722" />
-              <circle cx={450} cy={260} r={8} fill="#FDE047" />
+              <circle cx={450} cy={260} r={36} fill="#050505" stroke="#14F195" strokeWidth="1" />
+              <circle cx={450} cy={260} r={20} fill="#14F19522" />
+              <circle cx={450} cy={260} r={8} fill="#14F195" />
               <text
                 x={450}
                 y={262}
@@ -111,7 +111,7 @@ export default function CosmicMap({ overview }) {
                 fill="#050505"
                 fontWeight="700"
               >
-                GL
+                GP
               </text>
               <text
                 x={450}
@@ -119,7 +119,7 @@ export default function CosmicMap({ overview }) {
                 textAnchor="middle"
                 fontFamily="JetBrains Mono"
                 fontSize={9}
-                fill="#FDE047"
+                fill="#14F195"
                 letterSpacing="1.5"
               >
                 {formatNumber(overview?.total_repos || 0)} repos
@@ -145,7 +145,7 @@ export default function CosmicMap({ overview }) {
               const cy = 260 + Math.sin(angle) * distance;
               const repos = n.stats?.repos || 0;
               const r = 12 + Math.min(18, Math.log10(Math.max(1, repos)) * 4);
-              const color = n.online ? "#10B981" : "#EF4444";
+              const color = n.online ? "#14F195" : "#EF4444";
 
               return (
                 <g key={n.url}>
@@ -186,7 +186,7 @@ export default function CosmicMap({ overview }) {
                     fill="#F8FAFC"
                     letterSpacing="1.2"
                   >
-                    {n.label.replace("gitlawb.com", "")}
+                    {n.label.replace(".gitlawb.com", "").replace("gitlawb.com", "")}
                   </text>
                   <text
                     x={cx}
@@ -227,7 +227,7 @@ export default function CosmicMap({ overview }) {
             <defs>
               <linearGradient id="scan-gradient" x1="0" x2="1">
                 <stop offset="0%" stopColor="transparent" />
-                <stop offset="50%" stopColor="#FDE047" stopOpacity="0.5" />
+                <stop offset="50%" stopColor="#14F195" stopOpacity="0.5" />
                 <stop offset="100%" stopColor="transparent" />
               </linearGradient>
             </defs>

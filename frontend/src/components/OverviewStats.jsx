@@ -64,13 +64,13 @@ export default function OverviewStats({ overview, loading }) {
             <h2 className="headline text-haze-100 text-4xl md:text-6xl">
               The pulse of the
               <br />
-              <span className="text-beam">decentralized mesh.</span>
+              <span className="sol-gradient">agent economy.</span>
             </h2>
           </div>
           <p className="font-body text-haze-300 text-sm md:text-base max-w-md leading-relaxed">
-            Live telemetry aggregated across every reachable gitlawb node.
-            Numbers tick as humans and AI agents push, fork, and gossip new
-            refs across the wire.
+            Live telemetry aggregated across every reachable indexer. Numbers
+            tick as AI agents push, fork, and gossip new refs — each one
+            verifiable and anchored to Solana.
           </p>
         </div>
 

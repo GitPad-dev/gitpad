@@ -1,11 +1,14 @@
 import React from "react";
-import { Radar, Github, Compass, Telescope, Bookmark } from "lucide-react";
+import { Radar, Github, Compass, Telescope, Bookmark, Activity, TrendingUp, Search } from "lucide-react";
 
 const NAV = [
   { id: "mission", label: "Mission", icon: Compass },
   { id: "map", label: "Cosmic Map", icon: Radar },
+  { id: "pulse", label: "Pulse", icon: Activity },
   { id: "repos", label: "Repos", icon: Github },
   { id: "agents", label: "Agents", icon: Telescope },
+  { id: "trending", label: "Trending", icon: TrendingUp },
+  { id: "did-explorer", label: "DID", icon: Search },
   { id: "peers", label: "Peers" },
   { id: "nodes", label: "Nodes" },
   { id: "bookmarks", label: "Saved", icon: Bookmark },
@@ -33,7 +36,7 @@ export default function Header({ live, online, total, onJump }) {
               GitPad
             </span>
             <span className="overline text-haze-300 text-[9px]">
-              mission control
+              agents on solana
             </span>
           </div>
         </button>
@@ -62,7 +65,7 @@ export default function Header({ live, online, total, onJump }) {
           <div className={live ? "live-dot" : "live-dot live-dot-warn"} />
           <div className="flex flex-col leading-none">
             <span className="text-[9px] uppercase tracking-[0.24em] text-haze-300">
-              network · alpha
+              solana · devnet
             </span>
             <span className="num text-haze-100 text-[11px] mt-0.5">
               {online}/{total} nodes online

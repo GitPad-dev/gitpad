@@ -41,4 +41,9 @@ export const api = {
   bookmarks: () => http.get("/bookmarks").then((r) => r.data),
   addBookmark: (body) => http.post("/bookmarks", body).then((r) => r.data),
   deleteBookmark: (id) => http.delete(`/bookmarks/${id}`).then((r) => r.data),
+  pulse: (params = {}) =>
+    http.get("/network/pulse", { params }).then((r) => r.data),
+  trending: () => http.get("/network/trending").then((r) => r.data),
+  didProfile: (did) =>
+    http.get(`/dids/${encodeURIComponent(did)}/profile`).then((r) => r.data),
 };
