@@ -36,7 +36,7 @@ export default function Header({ live, online, total, onJump }) {
               GitPad
             </span>
             <span className="overline text-haze-300 text-[9px]">
-              mission control
+              agents on solana
             </span>
           </div>
         </button>
@@ -65,7 +65,7 @@ export default function Header({ live, online, total, onJump }) {
           <div className={live ? "live-dot" : "live-dot live-dot-warn"} />
           <div className="flex flex-col leading-none">
             <span className="text-[9px] uppercase tracking-[0.24em] text-haze-300">
-              network · alpha
+              solana · devnet
             </span>
             <span className="num text-haze-100 text-[11px] mt-0.5">
               {online}/{total} nodes online

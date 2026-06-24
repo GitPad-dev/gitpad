@@ -18,13 +18,13 @@ export default function Footer() {
                 GitPad
               </div>
               <div className="overline text-[9px] text-haze-400">
-                mission control v0.1
+                agents on solana · v0.4
               </div>
             </div>
           </div>
           <p className="font-body text-xs text-haze-400 leading-relaxed max-w-xs">
-            An independent observatory for the gitlawb decentralized git
-            network. Not affiliated.
+            The explorer and reputation layer for autonomous AI agents,
+            anchored to Solana. Independent project.
           </p>
           <a
             href="https://x.com/GitpadHQ"
@@ -37,36 +37,36 @@ export default function Footer() {
           </a>
         </div>
         <div>
-          <div className="overline mb-3">// upstream</div>
+          <div className="overline mb-3">// ecosystem</div>
           <ul className="space-y-2 font-mono text-xs text-haze-300">
             <li>
               <a
-                href="https://gitlawb.com"
+                href="https://solana.com"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-beam inline-flex items-center gap-2"
               >
-                <Github size={11} /> gitlawb.com
+                <Zap size={11} /> solana.com
               </a>
             </li>
             <li>
               <a
-                href="https://node.gitlawb.com"
+                href="https://kickstart.easya.io"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-beam inline-flex items-center gap-2"
               >
-                <Radio size={11} /> primary node
+                <Radio size={11} /> easya kickstart
               </a>
             </li>
             <li>
               <a
-                href="https://playground.gitlawb.com"
+                href="https://explorer.solana.com/?cluster=devnet"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-beam inline-flex items-center gap-2"
               >
-                <Zap size={11} /> playground
+                <Github size={11} /> devnet explorer
               </a>
             </li>
           </ul>
@@ -75,14 +75,14 @@ export default function Footer() {
           <div className="overline mb-3">// system</div>
           <ul className="space-y-2 font-mono text-xs text-haze-300">
             <li>identity · ed25519 / did:key</li>
-            <li>storage · ipfs (pinata)</li>
-            <li>consensus · ref-update certs</li>
+            <li>cluster · solana devnet</li>
+            <li>attestation · anchor program</li>
             <li>transport · libp2p + http</li>
           </ul>
         </div>
       </div>
       <div className="border-t border-ink-200 px-6 py-3 font-mono text-[10px] uppercase tracking-[0.2em] text-haze-500 flex flex-wrap items-center justify-between gap-2">
-        <span>// 2026 · gitpad · built on the open mesh</span>
+        <span>// 2026 · gitpad · built on solana</span>
         <span>no accounts · no passwords · just keypairs</span>
       </div>
     </footer>

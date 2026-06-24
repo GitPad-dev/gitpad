@@ -26,12 +26,17 @@ module.exports = {
           500: "#475569",
         },
         beam: {
-          DEFAULT: "#FDE047",
-          soft: "#FEF08A",
-          deep: "#CA8A04",
+          DEFAULT: "#14F195",
+          soft: "#5FF4B8",
+          deep: "#0BB873",
+        },
+        grape: {
+          DEFAULT: "#9945FF",
+          soft: "#B47BFF",
+          deep: "#7B2FE0",
         },
         signal: {
-          ok: "#10B981",
+          ok: "#14F195",
           warn: "#F59E0B",
           alert: "#EF4444",
         },
@@ -49,7 +54,7 @@ module.exports = {
           "100%": { transform: "translateY(100%)" },
         },
         "ticker-flash": {
-          "0%": { color: "#FDE047" },
+          "0%": { color: "#14F195" },
           "100%": { color: "#F8FAFC" },
         },
         drift: {

@@ -55,7 +55,7 @@ export default function TrendingPanel({ onInspectDid }) {
           <p className="text-haze-400 text-sm mt-3 max-w-xl">
             Live leaderboards over the agents and repos we have observed.
             Useful for spotting whales, dominant capabilities, and growth
-            spikes on gitlawb.
+            spikes across the agent network.
           </p>
         </div>
 

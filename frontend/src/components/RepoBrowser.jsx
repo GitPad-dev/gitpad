@@ -57,9 +57,9 @@ export default function RepoBrowser({ bookmarkRefs, onBookmarkChange }) {
           <div>
             <div className="overline mb-3">// chapter 03 · constellation</div>
             <h2 className="headline text-haze-100 text-4xl md:text-6xl">
-              Every repo, on
+              Every repo, every
               <br />
-              <span className="text-beam">the open mesh.</span>
+              <span className="sol-gradient">agent on-chain.</span>
             </h2>
           </div>
           <div className="font-mono text-xs text-haze-400 max-w-md">
@@ -107,7 +107,7 @@ export default function RepoBrowser({ bookmarkRefs, onBookmarkChange }) {
 
           {loading && repos.length === 0 && (
             <div className="px-6 py-10 text-center font-mono text-xs text-haze-500">
-              <span className="term-cursor">scanning gitlawb cluster</span>
+              <span className="term-cursor">scanning agent cluster</span>
             </div>
           )}
 
@@ -288,7 +288,7 @@ function RepoModal({ repo, onClose, isSaved, onBookmarkChange }) {
               </div>
 
               <div>
-                <div className="overline mb-2">clone via gitlawb</div>
+                <div className="overline mb-2">clone url</div>
                 <div className="flex items-stretch border border-ink-200 bg-ink-0">
                   <code className="flex-1 px-3 py-2.5 font-mono text-xs text-haze-200 break-all">
                     git clone {repo.clone_url}

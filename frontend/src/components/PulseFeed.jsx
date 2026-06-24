@@ -65,7 +65,7 @@ export default function PulseFeed({ onInspectDid }) {
             </h2>
             <p className="text-haze-400 text-sm mt-3 max-w-md">
               A merged stream of recent repo and agent events across every
-              gitlawb node we observe. Auto-refreshes every 30 seconds.
+              indexer we observe. Auto-refreshes every 30 seconds.
             </p>
           </div>
           <div className="flex items-center gap-2 flex-wrap" data-testid="pulse-filter-group">
